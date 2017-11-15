@@ -1,4 +1,13 @@
 Greetings from AYAN,
-Welcome to the WebProject wiki!
-Please go to  [Ayan's Creation url1](www.ayanchowdhury97.tk) or  [Ayan's creation url2](www.ayanchowdhury97.000webhostapp.com) for visiting my project.
 
+Welcome to the WebProject wiki!
+
+Please go to  [Ayan's Creation url1](www.ayanchowdhury97.tk)  for visiting my project.
+
+***
+
+If you have already gone through the above mentioned sites I  can list out its special features--
+
+1)It is a fully functional and responsive webpage.
+
+2)It has an online chat agent attached which is controlled by me myself--feel free to give it a try!!!
