@@ -6,7 +6,7 @@ Please go to  [Ayan's Creation url1](www.ayanchowdhury97.tk)  for visiting my pr
 
 ***
 
-![SiteOverview](https://github.com/GhAc-2017/WebProject/blob/master/pics/siteimg.jpg)
+![SiteOverview](https://github.com/GhAc-2017/WebProject/blob/master/pics/projimg2.jpg)
 
 ***
 ![siteimg2](https://github.com/GhAc-2017/WebProject/blob/master/pics/siteimg.jpg)
